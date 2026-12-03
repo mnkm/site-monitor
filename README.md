@@ -5,25 +5,25 @@
 ## 現在の状況
 
 <!-- status:start -->
-### 2026-12-01 の稼働状況
+### 2026-12-03 の稼働状況
 
-確認回数 24 / 24(判定不能 0)、証明書の期限まで残り mnkm.page 83 日・yurayurausui.fans 44 日
+確認回数 24 / 24(判定不能 0)、証明書の期限まで残り mnkm.page 81 日・yurayurausui.fans 43 日
 
 | 対象 | 稼働率 | 確認 | 失敗 | 平均応答 | 最大応答 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| ポータル | 100.00% | 24 | 0 | 256 ms | 629 ms |
-| prnb-songlist | 100.00% | 24 | 0 | 315 ms | 735 ms |
-| prnb-stream-calendar | 100.00% | 24 | 0 | 231 ms | 437 ms |
-| prnb-stream-calendar API | 100.00% | 24 | 0 | 453 ms | 1915 ms |
-| tanzaku-generator | 100.00% | 24 | 0 | 312 ms | 683 ms |
-| yura-teatime | 100.00% | 24 | 0 | 280 ms | 446 ms |
-| yura-fansite | 100.00% | 24 | 0 | 378 ms | 1006 ms |
-| yura-fansite API | 100.00% | 24 | 0 | 628 ms | 1919 ms |
-| prnb-stream-calendar 予定の同期 | 100.00% | 24 | 0 | 529 ms | 827 ms |
-| prnb-songlist データ(Google Apps Script) | 100.00% | 24 | 0 | 3133 ms | 4129 ms |
-| yura-teatime データ(Google スプレッドシート) | 100.00% | 24 | 0 | 1046 ms | 1437 ms |
-| robots.txt | 100.00% | 24 | 0 | 381 ms | 847 ms |
-| sitemap-tools.xml | 100.00% | 24 | 0 | 415 ms | 833 ms |
+| ポータル | 100.00% | 24 | 0 | 223 ms | 768 ms |
+| prnb-songlist | 100.00% | 24 | 0 | 249 ms | 469 ms |
+| prnb-stream-calendar | 100.00% | 24 | 0 | 187 ms | 334 ms |
+| prnb-stream-calendar API | 100.00% | 24 | 0 | 325 ms | 445 ms |
+| tanzaku-generator | 100.00% | 24 | 0 | 243 ms | 435 ms |
+| yura-teatime | 100.00% | 24 | 0 | 233 ms | 434 ms |
+| yura-fansite | 100.00% | 24 | 0 | 340 ms | 607 ms |
+| yura-fansite API | 100.00% | 24 | 0 | 526 ms | 949 ms |
+| prnb-stream-calendar 予定の同期 | 100.00% | 24 | 0 | 504 ms | 1342 ms |
+| prnb-songlist データ(Google Apps Script) | 100.00% | 24 | 0 | 3572 ms | 13196 ms |
+| yura-teatime データ(Google スプレッドシート) | 100.00% | 24 | 0 | 1018 ms | 1416 ms |
+| robots.txt | 100.00% | 24 | 0 | 439 ms | 2558 ms |
+| sitemap-tools.xml | 100.00% | 24 | 0 | 371 ms | 865 ms |
 
 月ごとの記録: [reports/](reports/)
 <!-- status:end -->
