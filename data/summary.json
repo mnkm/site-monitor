@@ -6353,5 +6353,107 @@
         "maxMs": 578
       }
     }
+  },
+  {
+    "day": "2026-12-16",
+    "runs": 24,
+    "inconclusive": 0,
+    "tls": {
+      "mnkm.page": 68,
+      "yurayurausui.fans": 59
+    },
+    "targets": {
+      "portal": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 195,
+        "maxMs": 386
+      },
+      "songlist": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 353,
+        "maxMs": 2666
+      },
+      "calendar": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 200,
+        "maxMs": 450
+      },
+      "calendar-api": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 372,
+        "maxMs": 751
+      },
+      "tanzaku": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 259,
+        "maxMs": 525
+      },
+      "teatime": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 260,
+        "maxMs": 457
+      },
+      "fansite": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 334,
+        "maxMs": 604
+      },
+      "fansite-api": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 846,
+        "maxMs": 8028
+      },
+      "calendar-sync": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 477,
+        "maxMs": 720
+      },
+      "songlist-data": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 3161,
+        "maxMs": 4403
+      },
+      "teatime-data": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 1138,
+        "maxMs": 2300
+      },
+      "robots": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 313,
+        "maxMs": 579
+      },
+      "sitemap-tools": {
+        "checks": 24,
+        "failures": 0,
+        "availability": 100,
+        "avgMs": 346,
+        "maxMs": 634
+      }
+    }
   }
 ]
