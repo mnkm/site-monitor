@@ -64,9 +64,9 @@ GitHub Actions の実行環境からのアクセスは、Cloudflare のボット
 
 ## 日次のまとめ
 
-- 毎日 2:30(JST)ごろに前日の結果を集計し、[`data/summary.json`](data/)、[`reports/`](reports/) の月ごとのファイル、この README の「現在の状況」を更新してコミットします。
+- 毎日 2:30(JST)の予定で前日の結果を集計し、[`data/summary.json`](data/)、[`reports/`](reports/) の月ごとのファイル、この README の「現在の状況」を更新してコミットします。
 - 毎時の結果は artifact として 7 日間残します。日次のまとめが実行されなかった日の分は、次の実行で 7 日前までさかのぼって集計します。
-- GitHub Actions の定期実行は遅れたり実行されなかったりするので、「確認回数」が 24 に届かない日があります。実行されなかった回は停止として数えません。
+- GitHub Actions の定期実行は、予定より数時間遅れることや、実行されないことがあります。そのため、「確認回数」が 24 に届かない日があります。実行されなかった回は停止として数えません。
 
 ## Cloudflare Workers からの起動
 
@@ -107,7 +107,7 @@ Actions タブで「Check sites」を手動で実行し、`simulate_down` に対
 │   └── lib.mjs                  # 共通の処理
 ├── .github/
 │   ├── workflows/check.yml      # 毎時の確認(Worker が毎時 0 分に起動。定期実行の毎時 5 分は予備)
-│   ├── workflows/daily.yml      # 毎日 2:30(JST)に実行
+│   ├── workflows/daily.yml      # 毎日 2:30(JST)の予定で実行
 │   └── dependabot.yml           # アクションの定期更新
 ├── worker/                      # 毎時の確認を起動する Cloudflare Worker(Cron Triggers)
 ├── data/summary.json            # 日ごとの集計(日次のまとめが更新)
